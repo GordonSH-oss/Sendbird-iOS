@@ -1,0 +1,40 @@
+# Send-iOS
+
+iOS 聊天应用 - Sendbird 学习项目
+
+这是一个完整的 iOS 聊天应用教学项目,使用 SwiftUI 和 Sendbird Chat SDK 构建。
+
+## 快速开始
+
+详细的开始指南请查看:
+
+- **[START_HERE.md](START_HERE.md)** - 项目概览和入口
+- **[QUICKSTART.md](QUICKSTART.md)** - 5分钟快速运行指南
+
+## 项目内容
+
+- ✅ 完整的源代码(7个Swift文件)
+- ✅ 详细的中文注释
+- ✅ MVVM 架构示例
+- ✅ SwiftUI 最佳实践
+- ✅ 完整的教学文档
+
+## 技术栈
+
+- Swift 5.0+
+- SwiftUI
+- Sendbird Chat SDK 4.0+
+- MVVM 架构
+- async/await 异步编程
+
+## 学习资源
+
+1. [START_HERE.md](START_HERE.md) - 从这里开始
+2. [QUICKSTART.md](QUICKSTART.md) - 快速开始指南
+3. [IOS_LEARNING_GUIDE.md](IOS_LEARNING_GUIDE.md) - iOS 核心概念
+4. [PROJECT_GUIDE.md](PROJECT_GUIDE.md) - 项目导航
+5. [README.md](README.md) - 项目详细说明
+
+## 许可
+
+本项目仅供学习使用。
